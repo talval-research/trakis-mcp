@@ -1,0 +1,18 @@
+{
+  "name": "trakis-mcp",
+  "description": "Trakis for Claude Code: SEO checks of any site, and your own sites' audits once you sign in.",
+  "owner": {
+    "name": "Trakis",
+    "email": "hello@trakis.io",
+    "url": "https://trakis.io"
+  },
+  "plugins": [
+    {
+      "name": "trakis",
+      "source": "./",
+      "description": "SEO checks inside Claude Code: an instant check of any public site, how to fix each problem, and with a free Trakis account your sites' audits, changes and Search Console gaps.",
+      "category": "development",
+      "tags": ["seo", "technical-seo", "site-audit", "search-console", "mcp"]
+    }
+  ]
+}

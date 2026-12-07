@@ -1,0 +1,15 @@
+{
+  "name": "trakis",
+  "displayName": "Trakis SEO",
+  "version": "1.0.0",
+  "description": "SEO checks inside Claude Code: an instant check of any public site, how to fix each problem, and with a free Trakis account your sites' audits, changes and Search Console gaps.",
+  "author": {
+    "name": "Trakis",
+    "email": "hello@trakis.io",
+    "url": "https://trakis.io"
+  },
+  "homepage": "https://trakis.io/connect",
+  "repository": "https://github.com/talval-research/trakis-mcp",
+  "license": "MIT",
+  "keywords": ["seo", "technical-seo", "site-audit", "search-console", "ai-search", "mcp"]
+}

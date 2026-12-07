@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "seo-checks": {
+      "type": "http",
+      "url": "https://trakis.io/mcp"
+    },
+    "site-audits": {
+      "type": "http",
+      "url": "https://trakis.io/mcp/account"
+    }
+  }
+}
